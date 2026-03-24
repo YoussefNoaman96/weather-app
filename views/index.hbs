@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Express Project</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body> 
+    <div class="container">
+        <div class="weather-card">
+            <h2><span class="icon"><i class="fa-solid fa-cloud-sun"></i></span> Weather App</h2>
+            <input type="text" id="address" placeholder="Enter country name">
+            <button id="getWeather">Get Weather</button>
+
+            <div id="results" style="display: none;">
+            <div class="result-item">
+                <span><i class="fa-solid fa-location-dot"></i></span>
+                <p>Country: <b id="location-text"></b></p>
+            </div>
+            <div class="result-item">
+                <span><i class="fa-solid fa-globe"></i></span>
+                <p>Latitude: <b id="latitude-text"></b></p>
+            </div>
+            <div class="result-item">
+                <span><i class="fa-solid fa-globe"></i></span>
+                <p>Longitude: <b id="longitude-text"></b></p>
+            </div>
+            <div class="result-item">
+                <span><i class="fa-solid fa-temperature-high"></i></span>
+                <p>Temperature: <b id="forecast-text"></b></p>
+            </div>
+            <p id="error-text" style="color: red;"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
